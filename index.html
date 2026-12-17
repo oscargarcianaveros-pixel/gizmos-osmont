@@ -1,17 +1,18 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>gizmos.osmont aerosol recargable</title>
-<meta name="claude:search" content="Página web de un aerosol recargable: un spray cuya válvula se desenrosca para rellenarlo con pintura, aceite, grasa, pegamento u otros fluidos y cargarlo con aire comprimido. Explica cómo funciona paso a paso, sus usos, por qué es ecológico, muestra vídeos de dibujos animados y datos del modelo de utilidad, con contacto. Web de producto, landing page de un invento.">
+<meta name="claude:search" content="Página web de GIZMOS OSMONT, con el lema Recarga, Reutiliza, Reduce y su logotipo en portada, sobre un aerosol recargable: un spray cuya válvula se desenrosca para rellenarlo con pintura, aceite, grasa, pegamento u otros fluidos y cargarlo con aire comprimido. Explica cómo funciona paso a paso, sus usos, por qué es ecológico, muestra vídeos de dibujos animados y datos del modelo de utilidad, con contacto. Web de producto, landing page de un invento.">
 <meta name="description" content="El aerosol que se rellena: desenroscas la válvula, lo llenas con tu pintura, aceite, grasa o pegamento y cargas aire comprimido. Un envase para siempre. Modelo de utilidad ES 1261729 U.">
+<link rel="icon" href="img/icono.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---deep:#12312b;--mint:#9fd9b9;--sun:#ffd23f;--paint:#f0823a;
+--deep:#0f2a1f;--mint:#a6e08c;--sun:#f47b20;--paint:#f0823a;
 --bg:light-dark(#fbfaf6,#0c1d19);--ink:light-dark(#14201d,#eef4f0);--soft:light-dark(#4a5a55,#b9cbc3);
 --card:light-dark(#ffffff,#13292a);--line:light-dark(#dfe6e2,#24403b);--mintbg:light-dark(#dff3e8,#173a31)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -34,28 +35,25 @@ p{margin:0 0 1em;max-width:62ch}
 /* nav */
 nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;border-bottom:1px solid #ffffff1f}
 nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:none}
-.logo{font-weight:800;font-size:22px;text-decoration:none;white-space:nowrap}
-.logo b{color:var(--mint)}
+.logo{font-weight:800;font-size:21px;text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:10px;letter-spacing:.02em}
+.logo img{border-radius:50%}
+.logo b{color:var(--sun)}
 nav .scroll{display:flex;gap:6px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 nav .scroll a{flex:none;text-decoration:none;padding:10px 12px;border-radius:10px;font-weight:600;color:#dcefe5}
 nav .scroll a:hover{background:#ffffff14}
 
 /* hero */
-.hero{background:var(--deep);color:#f3f8f5}
+.hero{background:radial-gradient(120% 90% at 75% 40%,#1d5a3a 0%,#0f2a1f 55%,#08170f 100%);color:#f3f8f5}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,4vw,56px);align-items:center}
 .hero p{font-size:clamp(18px,1.8vw,21px);color:#cfe6db}
 .hero .tag{display:inline-block;background:#ffffff14;color:var(--mint);border-radius:999px;padding:6px 14px;font-weight:600;margin-bottom:18px}
 .hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
-.hero svg{width:100%;height:auto;max-height:620px}
-.hero svg text{font:600 15px Barlow,sans-serif;fill:#e8f4ee}
-@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero svg{max-height:460px}}
-#liq{animation:fill 9s ease-in-out infinite;transform-origin:50% 100%;transform-box:fill-box}
-#liq,#stream{animation-name:fill,tint;animation-duration:9s,9s;animation-iteration-count:infinite}
-#stream{animation-name:tint,pour}
-@keyframes fill{0%,8%{transform:scaleY(.12)}55%,100%{transform:scaleY(1)}}
-@keyframes pour{0%,6%{opacity:0}10%,52%{opacity:1}58%,100%{opacity:0}}
-@keyframes tint{0%,24%{fill:#f0823a;stroke:#f0823a}25%,49%{fill:#e8a532;stroke:#e8a532}50%,74%{fill:#6e4426;stroke:#6e4426}75%,100%{fill:#28beb9;stroke:#28beb9}}
-@media(prefers-reduced-motion:reduce){#liq,#stream{animation:none}html{scroll-behavior:auto}}
+.hero h1{font-style:italic;text-transform:uppercase;letter-spacing:-.01em}
+.hero h1 span{color:var(--sun)}
+.logo-big{width:clamp(110px,14vw,170px);height:auto;border-radius:50%;margin-bottom:18px}
+.hero .can{width:100%;max-width:520px;margin-inline:auto;border-radius:24px;box-shadow:0 30px 60px #0007}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .can{max-width:380px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* steps */
 .steps{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
@@ -121,7 +119,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 
 <nav>
   <div class="wrap">
-    <a class="logo" href="#inicio">gizmos<b>.osmont</b></a>
+    <a class="logo" href="#inicio"><img src="img/icono.png" alt="" width="36" height="36">GIZMOS <b>OSMONT</b></a>
     <div class="scroll">
       <a href="#como">Cómo funciona</a>
       <a href="#usos">Usos</a>
@@ -136,57 +134,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 <header class="hero band" id="inicio">
   <div class="wrap">
     <div>
-      <span class="tag">Modelo de utilidad ES 1261729 U</span>
-      <h1>El aerosol que se rellena</h1>
-      <p>Desenroscas la válvula, lo llenas con tu pintura, aceite, grasa o pegamento, cargas aire comprimido y vuelves a pulverizar. La tapa va clipada como en cualquier spray: solo cambia la válvula. Un envase para siempre.</p>
+      <img class="logo-big" src="img/logo.jpg" alt="Logotipo GIZMOS OSMONT, soluciones industriales" width="640" height="640">
+      <span class="tag">Aerosol recargable · Modelo de utilidad ES 1261729 U</span>
+      <h1>Recarga. Reutiliza. <span>Reduce.</span></h1>
+      <p>Una segunda vida para tus envases. Desenroscas la válvula, lo llenas con tu pintura, aceite, grasa o pegamento, cargas aire comprimido y vuelves a pulverizar. La tapa va clipada como en cualquier spray: solo cambia la válvula. Un envase para siempre.</p>
       <div class="cta">
         <a class="btn solid" href="#como">Cómo funciona</a>
         <a class="btn" href="#videos">Ver vídeos</a>
       </div>
     </div>
-    <svg viewBox="0 0 400 560" role="img" aria-label="Aerosol recargable con la válvula desenroscada, rellenándose por el agujero de la tapa">
-      <defs>
-        <linearGradient id="metal" x1="0" x2="1"><stop offset="0" stop-color="#9aa5ad"/><stop offset=".35" stop-color="#eef2f4"/><stop offset="1" stop-color="#8c979f"/></linearGradient>
-        <linearGradient id="body" x1="0" x2="1"><stop offset="0" stop-color="#1f7a57"/><stop offset=".4" stop-color="#36b07f"/><stop offset="1" stop-color="#1a6a4c"/></linearGradient>
-        <clipPath id="win"><rect x="214" y="300" width="56" height="196" rx="12"/></clipPath>
-      </defs>
-      <ellipse cx="200" cy="530" rx="140" ry="16" fill="#0a1f1b"/>
-      <!-- body -->
-      <rect x="110" y="250" width="180" height="278" rx="18" fill="url(#body)"/>
-      <rect x="126" y="270" width="16" height="238" rx="8" fill="#ffffff" opacity=".22"/>
-      <!-- window with the liquid -->
-      <rect x="214" y="300" width="56" height="196" rx="12" fill="#e9f6ef" opacity=".85"/>
-      <g clip-path="url(#win)"><rect id="liq" x="214" y="320" width="56" height="176" fill="#f0823a"/></g>
-      <rect x="214" y="300" width="56" height="196" rx="12" fill="none" stroke="#0e2a24" stroke-width="3"/>
-      <!-- crimped dome (tapa clipada) -->
-      <path d="M110 254 Q110 196 200 188 Q290 196 290 254 Z" fill="url(#metal)"/>
-      <rect x="104" y="246" width="192" height="16" rx="8" fill="#c3cbd0" stroke="#7d878e" stroke-width="2"/>
-      <rect x="168" y="180" width="64" height="16" rx="8" fill="#c3cbd0" stroke="#7d878e" stroke-width="2"/>
-      <ellipse cx="200" cy="188" rx="18" ry="6" fill="#0e2a24"/>
-      <!-- valve, unscrewed and lifted aside -->
-      <g transform="translate(70 70) rotate(-12)">
-        <line x1="20" y1="70" x2="20" y2="190" stroke="#dfe7e3" stroke-width="5" stroke-linecap="round"/>
-        <rect x="2" y="22" width="36" height="50" rx="6" fill="url(#metal)" stroke="#5f6b72" stroke-width="2"/>
-        <g stroke="#5f6b72" stroke-width="2"><line x1="0" y1="50" x2="40" y2="53"/><line x1="0" y1="58" x2="40" y2="61"/><line x1="0" y1="66" x2="40" y2="69"/></g>
-        <rect x="-4" y="-6" width="48" height="30" rx="9" fill="#ffd23f" stroke="#0e2a24" stroke-width="3"/>
-      </g>
-      <!-- bottle pouring into the valve hole -->
-      <g transform="translate(262 62) rotate(28)">
-        <rect x="0" y="0" width="96" height="58" rx="14" fill="#f4f7f5" stroke="#0e2a24" stroke-width="3"/>
-        <rect x="-26" y="18" width="30" height="22" rx="5" fill="#f4f7f5" stroke="#0e2a24" stroke-width="3"/>
-      </g>
-      <path id="stream" d="M236 98 Q205 120 200 184" fill="none" stroke="#f0823a" stroke-width="9" stroke-linecap="round"/>
-      <!-- labels -->
-      <g stroke="#9fd9b9" stroke-width="1.5">
-        <line x1="60" y1="150" x2="18" y2="150"/><line x1="232" y1="252" x2="330" y2="252" /><line x1="270" y1="420" x2="330" y2="420"/>
-      </g>
-      <text x="14" y="140" text-anchor="start">Válvula</text>
-      <text x="14" y="172" text-anchor="start">roscada</text>
-      <text x="334" y="246" text-anchor="start">Tapa</text>
-      <text x="334" y="266" text-anchor="start">clipada</text>
-      <text x="334" y="414" text-anchor="start">Tu</text>
-      <text x="334" y="434" text-anchor="start">fluido</text>
-    </svg>
+    <img class="can" src="img/bote.jpg" alt="Aerosol rellenable GIZMOS OSMONT con flechas de reciclaje y hojas" width="494" height="700">
   </div>
 </header>
 
@@ -280,8 +237,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 
 <footer class="band" style="padding-block:28px">
   <div class="wrap">
-    <span>© 2026 gizmos.osmont · Óscar García</span>
-    <span>Aerosol recargable · Modelo de utilidad ES 1261729 U</span>
+    <span>© 2026 GIZMOS OSMONT · Soluciones industriales · Óscar García</span>
+    <span>Recarga. Reutiliza. Reduce. · Modelo de utilidad ES 1261729 U</span>
   </div>
 </footer>
 
@@ -312,7 +269,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     ["Barniz", "#b8a22e", "Madera y muebles, con el acabado que tú elijas."],
     ["Agua y limpiadores", "#7cc2ef", "Plantas, cristales y limpieza del hogar con un solo envase."]
   ];
-  const can = c => `<svg viewBox="0 0 56 84" aria-hidden="true"><rect x="20" y="2" width="16" height="10" rx="3" fill="#ffd23f"/><path d="M6 26 Q6 12 28 10 Q50 12 50 26Z" fill="#c3cbd0"/><rect x="6" y="24" width="44" height="58" rx="8" fill="#2a9b6e"/><rect x="28" y="34" width="14" height="42" rx="5" fill="#e9f6ef"/><rect x="28" y="50" width="14" height="26" rx="5" fill="${c}"/></svg>`;
+  const can = c => `<svg viewBox="0 0 56 84" aria-hidden="true"><rect x="20" y="2" width="16" height="10" rx="3" fill="#ffffff"/><path d="M6 26 Q6 12 28 10 Q50 12 50 26Z" fill="#c3cbd0"/><rect x="6" y="24" width="44" height="58" rx="8" fill="#1d5a3a"/><rect x="28" y="34" width="14" height="42" rx="5" fill="#e9f6ef"/><rect x="28" y="50" width="14" height="26" rx="5" fill="${c}"/></svg>`;
   document.getElementById("uses").innerHTML = uses.map(u =>
     `<div class="use">${can(u[1])}<div><h3>${u[0]}</h3><p>${u[2]}</p></div></div>`).join("");
 
