@@ -229,9 +229,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     </div>
     <div class="box">
       <span>Correo</span>
-      <span class="mail">gizmos.osmont@gmail.com</span>
+      <span class="mail">go@gizmososmont.com</span>
       <div class="acts">
-        <a class="btn solid" href="mailto:gizmos.osmont@gmail.com">Escribir</a>
+        <a class="btn solid" href="mailto:go@gizmososmont.com">Escribir</a>
         <button class="btn" id="copy" type="button">Copiar correo</button>
       </div>
       <span id="copied" aria-live="polite"></span>
@@ -294,8 +294,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 
   const copied = document.getElementById("copied");
   document.getElementById("copy").addEventListener("click", async () => {
-    try { await navigator.clipboard.writeText("gizmos.osmont@gmail.com"); copied.textContent = "Correo copiado."; }
-    catch { copied.textContent = "Cópialo de arriba: gizmos.osmont@gmail.com"; }
+    try { await navigator.clipboard.writeText("go@gizmososmont.com"); copied.textContent = "Correo copiado."; }
+    catch { copied.textContent = "Cópialo de arriba: go@gizmososmont.com"; }
   });
 }
 </script>
